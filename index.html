@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>칠해봄</title>
+<meta name="description" content="다녀온 곳을 칠해 가는 나만의 세계 여행 지도">
+<meta name="theme-color" content="#c9ebf7">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icon-192.png">
+<link rel="apple-touch-icon" href="./icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&family=Jua&display=swap">
+</head>
+<body>
+<canvas id="map" role="img" aria-label="다녀온 곳이 색칠된 세계 지도"></canvas>
+<header>
+  <button id="brand" title="세계 전체 보기"><strong>칠해봄</strong><span id="stats"></span></button>
+  <nav><button id="btn-list">여행 목록</button><button id="btn-settings">설정</button></nav>
+</header>
+<nav id="crumbs" aria-label="보고 있는 지역" hidden></nav>
+<div id="zoom"><button aria-label="확대">+</button><button aria-label="축소">−</button></div>
+<button id="add">+ 여행 추가</button>
+<aside id="panel" hidden tabindex="-1"></aside>
+<div id="pickbar" hidden></div>
+<dialog id="dialog"></dialog>
+<div id="toast" role="status"></div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
